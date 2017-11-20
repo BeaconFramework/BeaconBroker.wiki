@@ -1,5 +1,6 @@
 Welcome to the BeaconBroker wiki!
 # Introduction
+
 The Beacon Broker **[BB]** is an orchestrator useful for the deployment of the virtual resources in the federation.
 The borrower, the tenant representation at federation level, has agreement with several cloud involved in the federation. 
 The BB interacts with their users with a series of REST API. 
